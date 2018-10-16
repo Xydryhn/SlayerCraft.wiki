@@ -12,32 +12,32 @@ This pages intends to list all ores from all mods, so we have an overview of wha
 - Emerald Ore (overworld)
 - Nether Quartz Ore (nether)
 
-Emerald uses:
+> Emerald uses:
 
-- Extra Utilities: Retrieval Node (items)
-- Tinkers Construct: Silky Jewel
-- Botania: The Spectator, Ring of Dexterous Motion, Cloak of Balance
-- Building Gadgets: Template Manager, Copy-Paste Gadget
-- Environmental Tech: Night Vision Modifier, Structure Frame Tier 4
-- Industrial Goregoing: Mob Duplicator, Anymal Baby Separator, Villager Trade Exchanger, Range Addon tier 11, Fortune Addon
-- Pam's Harvestcraft: Shipping Bin, Market
-- RFTools: Powercell, Storage Tablet, Shape Card (Fortune Quarry), Dimensional Shard
-- Lycanites Mobs: Emerald Soulkey, Verdant Cinderfall Sword, Dawon Treat, Verdant Venom Axeblade, 
-- OpenBlocks: Villager Highlighter
-- Random Things: Spectre Lens, Imbuing Station, Emerald Compass
-- Reliquary: Wraith Node, Emperor's Chalice
-- RFTools Control: CPU Core S1000, Advanced Network Card
-- Secret Rooms 5: Programmable Switch Probe
-- Storage Drawers: Storage Upgrade (V)
-- Waystone: Warp Stone
-- /dank/null: Docking Station
-- Integrated Tunnels: Player Simulator
-- Actually Additions: Lens of the Miner, Emerald Pickaxe, Emerald Sword, Emerald Axe, Emerald Shovel, Emerald Hoe, Emerald Helmet, Emerald Chestplate, Emerald Pants, Emerald Boots
-- Thermal Foundation: Tome of Knowledge, Emerald Gear, Augment: Numismatic Press, Augment: Lapidary Calibration
-- OpenComputers: Experience Upgrade, Trading Upgrade
-- Binnie Core: Gold Compartment, Diamond Compartment
-- Binnie's Genetics: Inoculator
-- Ender IO: Vibrant Crystal
+> - Extra Utilities: Retrieval Node (items)
+> - Tinkers Construct: Silky Jewel
+> - Botania: The Spectator, Ring of Dexterous Motion, Cloak of Balance
+> - Building Gadgets: Template Manager, Copy-Paste Gadget
+> - Environmental Tech: Night Vision Modifier, Structure Frame Tier 4
+> - Industrial Goregoing: Mob Duplicator, Anymal Baby Separator, Villager Trade Exchanger, Range Addon tier 11, Fortune Addon
+> - Pam's Harvestcraft: Shipping Bin, Market
+> - RFTools: Powercell, Storage Tablet, Shape Card (Fortune Quarry), Dimensional Shard
+> - Lycanites Mobs: Emerald Soulkey, Verdant Cinderfall Sword, Dawon Treat, Verdant Venom Axeblade, 
+> - OpenBlocks: Villager Highlighter
+> - Random Things: Spectre Lens, Imbuing Station, Emerald Compass
+> - Reliquary: Wraith Node, Emperor's Chalice
+> - RFTools Control: CPU Core S1000, Advanced Network Card
+> - Secret Rooms 5: Programmable Switch Probe
+> - Storage Drawers: Storage Upgrade (V)
+> - Waystone: Warp Stone
+> - /dank/null: Docking Station
+> - Integrated Tunnels: Player Simulator
+> - Actually Additions: Lens of the Miner, Emerald Pickaxe, Emerald Sword, Emerald Axe, Emerald Shovel, Emerald Hoe, Emerald Helmet, Emerald Chestplate, Emerald Pants, Emerald Boots
+> - Thermal Foundation: Tome of Knowledge, Emerald Gear, Augment: Numismatic Press, Augment: Lapidary Calibration
+> - OpenComputers: Experience Upgrade, Trading Upgrade
+> - Binnie Core: Gold Compartment, Diamond Compartment
+> - Binnie's Genetics: Inoculator
+> - Ender IO: Vibrant Crystal
 
 ## Abyssalcraft
 
