@@ -13,7 +13,7 @@ This pages intends to list all ores from all mods, so we have an overview of wha
 - Nether Quartz Ore (nether)
 
 > Emerald uses:
-
+> 
 > - Extra Utilities: Retrieval Node (items)
 > - Tinkers Construct: Silky Jewel
 > - Botania: The Spectator, Ring of Dexterous Motion, Cloak of Balance
