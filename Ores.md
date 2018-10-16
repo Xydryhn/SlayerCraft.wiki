@@ -55,10 +55,17 @@ This pages intends to list all ores from all mods, so we have an overview of wha
 - Dreaded Abyssalnite Ore (dreadlands)
 - Abyssalnite Ore (dreadlands)
 
+> - Uses of Coralium Ore: necessary for the gateway key and important ingredient for Abyssalcraft items
+> - Uses of Nitre Ore: can be refined to fuel (couldn't find any other uses so far)
+> - Uses af Abyssalnite Ore: used to craft high level Abyssalcraft items, which are mostly useful in Abyssalcraft itself
+
 ## Applied Energistics
 
 - Certus Quartz Ore (overworld)
 - Charged Certus Quartz Ore (overworld)
+
+> Uses of Charged Certus Quartz Ore: necessary to get started in AE
+> Uses of Certus Quartz Ore: used in machine crafting
 
 ## Aroma1997's Dimensional World
 
@@ -80,6 +87,10 @@ This pages intends to list all ores from all mods, so we have an overview of wha
 - Copper Ore (overworld)
 - Tin Ore (overworld)
 
+> Uses of Apatite Ore: as fertilizer
+> Uses of Copper Ore: used extensively in machine creation
+> Uses of Tin Ore: used to craft some machines
+
 ## Immersive Engineering
 
 - Copper Ore (overworld)
@@ -93,11 +104,15 @@ This pages intends to list all ores from all mods, so we have an overview of wha
 
 - Ender Biotite Ore (end)
 
+> Uses of Ender Biotite Ore: to craft some circuits (weather sensor, randomizer) as well as Basalt blocks
+
 ## RFTools
 
 - Dimensional Shard Ore (overworld)
 - Dimensional Shard Ore (nether)
 - Dimensional Shard Ore (end)
+
+> Uses of dimensional shards: used to craft RFTools machinery
 
 ## Thaumcraft
 
