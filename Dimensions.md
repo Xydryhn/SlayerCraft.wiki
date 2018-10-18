@@ -16,8 +16,8 @@
 
 ## Aroma1997's Mining Dimension (6)
 
-- Easy difficulty?
-- Moderate ore content?
+- Make it hard to stay there
+- Spawn some of the more rare ores too
 
 ## Abyssalcraft Abyssal Wasteland (50)
 
@@ -51,3 +51,9 @@
 ## Compact Machine Dimension (144)
 
 - Make sure no mobs spawn here...
+
+## Custom dimension: Cave World?
+
+- Ultra-difficult area
+- Very rich in resources
+- Not suitable for quarries
