@@ -57,6 +57,7 @@
 - Ultra-difficult area
 - Very rich in resources
 - Not suitable for quarries
+- Nether-like
 
 ## Custom dimension: Peaceful Dimension
 
