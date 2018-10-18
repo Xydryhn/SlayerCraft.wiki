@@ -57,3 +57,8 @@
 - Ultra-difficult area
 - Very rich in resources
 - Not suitable for quarries
+
+## Custom dimension: Peaceful Dimension
+
+- Easy
+- Very low in resources
