@@ -21,6 +21,7 @@ This page lists duplicate content, which should be disabled or removed from the 
 
 - Copper/Tin Powder: use TE's Pulverized Copper/Tin
 - Steel
+- Coal powder
 
 ## Forestry
 
