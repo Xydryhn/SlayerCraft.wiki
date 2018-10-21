@@ -6,6 +6,10 @@ This page lists duplicate content, which should be disabled or removed from the 
 
 - Copper ingots, Tin ingots: hide them and make the ores melt to TE ingots instead
 
+## Better with mods
+
+- Steel
+
 ## Career Bees
 
 - Iron/Gold/Copper/Tin/Bronze du
@@ -20,6 +24,7 @@ This page lists duplicate content, which should be disabled or removed from the 
 ## Ender IO
 
 - Copper/Tin Powder: use TE's Pulverized Copper/Tin
+- Steel
 
 ## Forestry
 
@@ -34,6 +39,7 @@ This page lists duplicate content, which should be disabled or removed from the 
 - Copper/silver/lead/nickel/iron nugget
 - Copper/silver/lead/nickel/iron plate
 - Block of silver/lead/nickel
+- Steel
 
 ## JAOPCA
 
