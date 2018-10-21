@@ -39,7 +39,8 @@ This page lists duplicate content, which should be disabled or removed from the 
 - Copper/silver/lead/nickel/iron nugget
 - Copper/silver/lead/nickel/iron plate
 - Block of silver/lead/nickel
-- Steel
+- Electrum (block, ingots, dust, nugget, plate)
+- Steel (block, ingot, nugget, plate)
 
 ## JAOPCA
 
