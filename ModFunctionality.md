@@ -14,13 +14,12 @@ This page contains an overview of the content mods in the game and the gameplay 
     - Requires a sufficient number of Shadow Fragments, which are dropped by Shadow Monsters in Darkland Mountains only (a mob spawner can help with this)
     - Requires an eye of ender, a transmutation gem (2 diamonds + 4 blaze powder + 2 ender pearls) and an animal to sacrifice
 - The Dreadlands
-    - 
 - Omothol
 - The Dark Realm
 
 Some notes:
 - In multiplayer with many players looting shoggoth lairs for the statuas can be an issue if other players already looted shoggoth lairs. This can be fixed by a mob spawner with shoggoths; if a bunch of shoggoths share the same area, they will spawn the necessary structures to get the statues. This can be done with an Ender IO or Industrial Foregoing based spawner.
-- In fact, using a spawner can also be used as somewhat less challenging way to get started with Abyssalcraft. In this case, the player only need to catch a single Shoggoth in a soul vial or mob emprisonment tool. This also makes for a nice monolith stone farm. However, care needs to be taken: Shoggoth spawn children; and those may spawn outside the farm if the walls aren't thick enough; so at least 4 blocks thick walls are recommended! Also, Shoggoths can break blocks with their projectiles. It is recommended to keep them in check until sufficient Monolith Stone is available to build a proper cage.
+- In fact, using a spawner can also be used as somewhat less challenging way to get started with Abyssalcraft. In this case, the player only need to catch a single Shoggoth in a soul vial or mob emprisonment tool. This also makes for a nice monolith stone farm. However, care needs to be taken: Shoggoth spawn children; and those may spawn outside the farm if the walls aren't thick enough; so at least 4 blocks thick walls are recommended! Also, Shoggoths can break blocks with their projectiles. It is recommended to keep them in check until sufficient Monolith Stone is available to build a proper cage. Don't underestimate the trouble from a Shoggoth infestation.
 - The shadow fragments can also be obtained with the help of a mob factory; for woot, a tier 1 factory is sufficient for this. This avoids the need to stay in the dangerous mountains at night, except for the first shadow mob in order to create the shard.
 
 # Actually Additions
