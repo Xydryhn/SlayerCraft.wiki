@@ -20,7 +20,12 @@ This page contains an overview of the content mods in the game and the gameplay 
 Some notes:
 - In multiplayer with many players looting shoggoth lairs for the statuas can be an issue if other players already looted shoggoth lairs. This is only a problem if the looting player removes the shoggoth biomass (these blocks spawn the shoggoth). A shoggoth farm is also an alternative - in this case an exploring player only needs to catch a single mob - but it's challenging to build a farm that doesn't lead to an infestation. (these should be kept underground or in the mining dimension) Shoggoth farms, however, provide a renewable source of both statues and monolith stone.
 - The shadow fragments can also be obtained with the help of a mob factory; for woot, a tier 1 factory is sufficient for this. This avoids the need to stay in the dangerous mountains at night, except for the first shadow mob in order to create the shard.
-- Shoggoths can climb like spiders. They even manage to get past a single block ridge, so a double block ridge is necessary in order to create an effective wall.
+- Creating walls to protect against Shoggots is very challenging. Shoggoths can climb like spiders. They even manage to get past a single block ridge, so a double block ridge is necessary in order to create an effective wall. Also, groups of shoggoths (6+) spawn monoliths, and these monoliths on their turn spawn shoggoths. An effective wall needs to be at least 5 blocks thick, with no single empty spot in the wall, as even the smallest empty space can (and will) be used to spawn a Monolith! Also be aware that shoggoths generate goo, and this goo builds up past one block. This can be avoided by creating a floor out of monolith stone. A second problem is that shoggots break stone around them when they spawn. This problem does not occur with monolith stone. Thus in order to create a shoggoth wall:
+    - The wall needs 2 layers of monolith stone on the shoggoth side
+    - The wall needs to be at least 5 layers thick (the outer 3 layers can be anything)
+    - The wall should be at least 4 blocks tall
+    - At the shoggoth side there should be a ridge of at least 2 blocks on top of the wall, and the floor must be monolith blocks up to 4 blocks away
+    - Let's just conclude that walling out shoggoths is not a practical solution :P but it's possible!
 
 # Actually Additions
 
