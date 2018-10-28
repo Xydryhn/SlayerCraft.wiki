@@ -7,14 +7,21 @@ This page contains an overview of the content mods in the game and the gameplay 
 # AbyssalCraft
 
 - Adds 4 explorable dimensions with their own mobs. (Also adds some of the mobs to the overworld)
-- Abyssal Wasteland: requires a gateway key
-    - Requires 27 coralium ore (spawns in swamp and ocean biomes)
+- Abyssal Wasteland: requires a gateway key, which is quite a project to do
+    - Requires 27 coralium gems (spawns in swamp and ocean biomes; equals 2 veins)
     - Requires the Necronomicon (and the creation of an overworld altar, but that's easy)
+    - Need to find a Shoggoth Lair in a river or swamp and take the statues (clearing out the Shoggoth is a bit of a challenge; as is finding the lair)
+    - Requires a sufficient number of Shadow Fragments, which are dropped by Shadow Monsters in Darkland Mountains only (a mob spawner can help with this)
     - Requires an eye of ender, a transmutation gem (2 diamonds + 4 blaze powder + 2 ender pearls) and an animal to sacrifice
 - The Dreadlands
     - 
 - Omothol
 - The Dark Realm
+
+Some notes:
+- In multiplayer with many players looting shoggoth lairs for the statuas can be an issue if other players already looted shoggoth lairs. This can be fixed by a mob spawner with shoggoths; if a bunch of shoggoths share the same area, they will spawn the necessary structures to get the statues. This can be done with an Ender IO or Industrial Foregoing based spawner.
+- In fact, using a spawner can also be used as somewhat less challenging way to get started with Abyssalcraft. In this case, the player only need to catch a single Shoggoth in a soul vial or mob emprisonment tool. This also makes for a nice monolith stone farm. However, care needs to be taken: Shoggoth spawn children; and those may spawn outside the farm if the walls aren't thick enough; so at least 4 blocks thick walls are recommended! Also, Shoggoths can break blocks with their projectiles. It is recommended to keep them in check until sufficient Monolith Stone is available to build a proper cage.
+- The shadow fragments can also be obtained with the help of a mob factory; for woot, a tier 1 factory is sufficient for this. This avoids the need to stay in the dangerous mountains at night, except for the first shadow mob in order to create the shard.
 
 # Actually Additions
 
@@ -30,7 +37,13 @@ This page contains an overview of the content mods in the game and the gameplay 
 
 # ArchitectureCraft
 
+- Adds blocks that can be shaped in many different shapes
+- Requires a sawbench
+
 # Aroma1997s Dimensional World
+
+- Adds a mineable dimension
+- Requires the construction and activation of a portal (cheap)
 
 # AtomicStryker's Battle Towers
 
@@ -193,6 +206,17 @@ This page contains an overview of the content mods in the game and the gameplay 
 # Waystones
 
 # Woot
+
+In order to create a mob factory:
+- Create a Stygian Anvil (this requires iron ore, netherrack and soul sand)
+- Create an Ender Shard, hit the target mob with it, and kill it (with something else) - requires an eye of ender
+- Craft a factory base, prism, (requires magma blocks, all colors of dye)
+- Craft a factory controller (1 factory base + 1 controller core + 1 programmed ender shard)
+- Craft a factory heart (1 factory base + 1 heart core)
+- Craft a factory importer (1 factory base + 1 hopper + 1 chest + 1 bucket)
+- Craft a factory exporter
+- Tier 1: 14 factory bone casing + 10 factory flesh casing + 2 upgrade base + 2 tier 1 caps
+- Remote structure: power cell, importer, exporter
 
 # XNet
 
