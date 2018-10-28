@@ -8,10 +8,11 @@ This page contains an overview of the content mods in the game and the gameplay 
 
 - Adds 4 explorable dimensions with their own mobs. (Also adds some of the mobs to the overworld)
 - Abyssal Wasteland: requires a gateway key
-    - Requires 27 coralium ore to be found in the overworld (spawns in swamp and ocean biomes)
+    - Requires 27 coralium ore (spawns in swamp and ocean biomes)
     - Requires the Necronomicon (and the creation of an overworld altar, but that's easy)
-    - Requires an eye of ender, a transmutation gem (2 diamonds + 4 blaze powder + 2 ender pearls) and something to sacrifice
+    - Requires an eye of ender, a transmutation gem (2 diamonds + 4 blaze powder + 2 ender pearls) and an animal to sacrifice
 - The Dreadlands
+    - 
 - Omothol
 - The Dark Realm
 
