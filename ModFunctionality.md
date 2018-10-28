@@ -20,7 +20,7 @@ This page contains an overview of the content mods in the game and the gameplay 
 Some notes:
 - In multiplayer with many players looting shoggoth lairs for the statuas can be an issue if other players already looted shoggoth lairs. This is only a problem if the looting player removes the shoggoth biomass (these blocks spawn the shoggoth). A shoggoth farm is also an alternative - in this case an exploring player only needs to catch a single mob - but it's challenging to build a farm that doesn't lead to an infestation. (these should be kept underground or in the mining dimension) Shoggoth farms, however, provide a renewable source of both statues and monolith stone.
 - The shadow fragments can also be obtained with the help of a mob factory; for woot, a tier 1 factory is sufficient for this. This avoids the need to stay in the dangerous mountains at night, except for the first shadow mob in order to create the shard.
-- Shoggoths can climb like spiders. They even manage to get past a single block ridge! However, they can't jump out of water, so a water pool surrounded by a wall can act as barrier.
+- Shoggoths can climb like spiders. They even manage to get past a single block ridge, so a double block ridge is necessary in order to create an effective wall.
 
 # Actually Additions
 
