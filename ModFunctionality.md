@@ -8,12 +8,14 @@ This page contains an overview of the content mods in the game and the gameplay 
 
 - Adds 4 explorable dimensions with their own mobs. (Also adds some of the mobs to the overworld)
 - Abyssal Wasteland: requires a gateway key, which is quite a project to do
-    - Requires 27 coralium gems (spawns in swamp and ocean biomes; equals 2 veins)
+    - Requires 27 coralium gems (spawns in swamp and ocean biomes; equals 2 veins of coralium ore)
+    - Other resources: 2 diamonds, 4 blaze powder, 2 ender pearls
     - Requires the Necronomicon (and the creation of an overworld altar, but that's easy)
     - Need to find a Shoggoth Lair in a river or swamp and take the statues (clearing out the Shoggoth is a bit of a challenge; as is finding the lair)
     - Requires a sufficient number of Shadow Fragments, which are dropped by Shadow Monsters in Darkland Mountains only (a mob spawner can help with this)
-    - Requires an eye of ender, a transmutation gem (2 diamonds + 4 blaze powder + 2 ender pearls) and an animal to sacrifice
+    - Requires an animal to sacrifice
 - The Dreadlands
+    - TODO: other dimensions
 - Omothol
 - The Dark Realm
 
@@ -29,11 +31,46 @@ Some notes:
 
 # Actually Additions
 
+- Vertical Digger: small quarry, digs a 5x5 hole
+    - Machinery for crafting: atomic reconstructor, empowerer
+    - 3 diamonds, 52 redstone, 79 iron, 10 black quartz, 9 coal, 9 black dye, 9 flint
+- Farmer: plants and harvests crops in a 9x9 area in front of it (also tills the dirt)
+    - Machinery for crafting: atomic reconstructor
+    - 40 iron, 1 black quartz (and 4 seeds + 4 sticks)
+- Shock Absorber: protects against explosives of any kind
+    - Machinery for crafting: atomic reconstructor, empowerer
+    - 4 obsidian, 4 redstone, 1 black quartz, 1 gold 4 coal, 4 black dye, 4 charcoal, 4 flint
+- Ranged collector: collects items around it, in a range of 6 blocks (can filter)
+    - Machinery for crafting: atomic reconstructor
+    - 1 coal, 2 ender pearls, 9 iron, 1 black quartz
+- Auto-Breaker: breaks block in front of it
+    - Machinery for crafting: atomic reconstructor
+    - 1 black quartz, 4 redstone, 1 coal
+    - Also exists in a long-range version, 3 auto-breakers + 1 more coal
+- Auto-Placer: places a block in front of it
+    - Machinery for crafting: atomic reconstructor
+    - 1 lapis lazuli, 1 black quartz, 4 redstone
+- Fluid collector: same as Auto-Breaker + 2 buckets
+- Fluid places: same as Auto-Placer + 2 buckets
+- Automatic feeder: feeds animals until a lot are in range
+    - Machinery for crafting: atomic reconstructor
+    - 2 carrots + 2 gold ingots + 2 black quartz + 8 redstone
+- Handheld Filler: fills an area with blocks (practical for small areas)
+    - Machinery for crafting: atomic reconstructor, empowerer, something to charge items (such as wired charger)
+    - 2 diamonds, 17 iron, 3 black quartz, 13 redstone, 7 snowballs, 7 gray dye, 4 gold
+- Greenhouse: speeds up plant growth when placed above the plant
+    - 3 prismarine shard + 1 lapis lazuli + cyan dye + 4 saplings + 4 glass (gives 2 glass)
+- Teleport Staff: teleports to the location where you are looking at
+    - 12 ender pearls + 9 diamonds + 18 black quartz + 1 gold + 5 redstone + 5 iron
+- Drill: electric version of a diamond pick
+    - 72 iron, 2 gold, 6 black quartz, 25 redstone
+- Wings of the bats: creative flight
+    - Requires ender star (wither star + dragon's breath)
+    - 18 diamonds + 4 clay + 2 clay blocks + 2 light blue pigment + 6 bat's wing
+
 # Actually Baubles
 
 # ActuallyComputers
-
-# Akashic Tome
 
 # Applied Energistics 2
 
@@ -42,7 +79,8 @@ Some notes:
 # ArchitectureCraft
 
 - Adds blocks that can be shaped in many different shapes
-- Requires a sawbench
+- Requires a sawbench (which just needs 6 iron and some wood)
+- Not much explanation needed; just input blocks in the sawbench
 
 # Aroma1997s Dimensional World
 
@@ -91,7 +129,12 @@ Some notes:
 
 # Ender Storage
 
-# Ender Zoo
+Provides 2 blocks and one item:
+- Ender Chest: synchronizes contents between all other ender chests of the same color. Right-click on any of the 3 "lock digits" with a dye to change the color. Right-click the latch with a diamond to turn it into a personal chest. Requires an ender pears, 4 blaze rods, 2 obsidian and one wool.
+- Ender Tank: does the same but for liquids. Same requirements + a cauldron.
+- Ender Pouch: connects to an ender chest by shift-right clicking the chest. Requires 2 leather, 4 blaze powder and an ender pearl.
+
+These items are easily accessible once a blaze and ender pearl farm have been setup.
 
 # Engineer's Doors
 
@@ -167,6 +210,11 @@ Some notes:
 
 # RFTools
 
+- Builder: can be used for automatic construction, as quarry, as pump
+    - 1 ender pearl, 3 redstone, 16 clay, 4 iron, 2 gold nuggets, 2 blue dye
+    - Quarry card: 3 iron, 6 redstone, 4 diamonds, 2 clay, 4 paper
+    - Pump card: 13 iron, 6 redstone, 2 clay, 4 paper
+
 # RFTools Control
 
 # Robotic Parts
@@ -226,6 +274,7 @@ In order to create a mob factory:
 
 # == Other Functionality that could be explained or mentioned
 
+- Akashic Tome
 - Baubles
 - Bed Bugs
 - Carry On
