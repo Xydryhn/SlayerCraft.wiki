@@ -2,7 +2,12 @@ This page contains an overview of the content mods in the game and the gameplay 
 
 # /dank/null
 
-# The Betweenlands (in the modpack or not?)
+# The Betweenlands
+
+- Adds a dark swamp dimension (The Betweenlands) which is both scary and dangerous
+- In this dimension, different weapons and armor needs to be used, since regular armor and weapons are ineffective
+- Food is also different (and alternate farming systems are available)
+- Additionally, Lycanites Mobs also spawn here! These DO require regular weapons, Betweenlands weapons are ineffective... have fun. Thou shall suffer.
 
 # AbyssalCraft
 
@@ -122,6 +127,31 @@ Some notes:
 # Doomlike Dungeons
 
 # Embers Rekindled
+
+To get started with Embers
+- An Ancient Golem needs to be killed (to craft the Ancient Codex)
+- An ember bore is needed (12 clay, 3 sand, 11 iron, 2 lead, 1 copper, 1 redstone)
+- This ember bore has to be placed at bedrock level and supplied with coal (item pipes can be used for this; costing 3 lead for 8 pipes + 2 redstone and a caminite plate for the extraction pipe)
+- The mined ember crystals then need to go into the ember activator (6 copper, 2 iron)
+- It is recommended to upgrade to the Pressure Refinery for +50% up to +200% yield depending on surrounding lava blocks (12 copper, 4 iron)
+
+Features:
+- Item transportation: 3 lead yields 8 item pipes; but an extractor requires 2 pipes + 2 redstone (and a caminite plate, which is only 4 clay + 1 sand for 2 plates)
+- Fluid transportation: 3 iron for 8 fluid pipes; also 2 pipes + 2 redstone + 1 caminite plate for an extractor
+- Smelting: ores can be molten for ore doubling in a Melter (1 copper, 10 iron, 1 redstone, 1 lead, some caminite). Ingots, plates and gears can be molten down too. Requires embers energy to function.
+- Alloying: many common molten alloying recipes are supported in the Embers mixer (7 iron, 1 copper).
+- Casting: the Embers stamper + Stamp Base can turn molten metal into ingots, plates or gears; all liquids are supported (1 copper, 14 iron, some caminite). Nice animation.
+- Resource generation: crystal seeds generate tiny amounts of gold/lead/iron/copper/silver when powered with ember
+- Torch placement: the Glimmer Crystal can place glimmers on the wall, which give light. The Glimmer Crystal recharges by itself and thus is infinite. The Glimmer Lamp can do the same, but shoots the Glimmer to the targeted block instead. Requires alchemy machinery and some dawnstone (gold + copper)
+- Automatic Breaker: block breaker (3 iron + 1 redstone + 4 lead)
+- Armor augments:
+    - Eerie Mark: scares some mobs, causing them to only attack when provoked. Effectiveness depends on modifier level.
+    - Fallen Wisdom: boost experience dropped from killed creatures
+    - Flame Barrier: attacking creatures catch some fire
+    - Cinder Jet: can be used to perform a dash
+    - Blasting Core: breaks nearby blocks when applied to tools; creates a small explosion when applied on weapons
+- Blazing Ray: weapon constructed from 4 dawnstone + 2 iron (requires alloying, either via the Embers machines or something else). Requires Mantle Jars or Mantle Cartridges as power source, which need to be charged using Embers machinery. 7 damage per shot, very long range, can fire quickly at very low accuracy, or very accurate if time is given for it to charge up before shooting.
+- Grandhammer: slow melee weapon, but 11 damage per swing. Kicks ass. (but not as powerful as the Emeradic Crystal Sword)
 
 # Ender IO
 
