@@ -81,6 +81,14 @@ Some notes:
 
 # Architect
 
+- Enables copying structures
+- Create a sketch (ender pearl + 5 leather + 2 paper + 1 string)
+- Right-click the blocks you want added
+- Hold right-click once the sketch is completed ("Eat")
+- Right-click to place the structure - requires the respective blocks in the inventory
+- Item providers and Fluid providers can be used to load blocks from an inventory.
+- Structures can be rotated as well
+
 # ArchitectureCraft
 
 - Adds blocks that can be shaped in many different shapes
