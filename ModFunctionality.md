@@ -234,6 +234,17 @@ These items are easily accessible once a blaze and ender pearl farm have been se
 
 # Portality
 
+Creates portals; which can be interdimensional. These can also transport items, fluids and energy between portals.
+
+To create a portal: (note that at least 2 portals are needed)
+
+- a portal controller is needed (4 diamonds, 1 block of quartz, 16 quartz, 16 stone)
+- at least 3 rings are needed (26 blocks = 104 quartz + 104 stone) for a range of 600m
+- each extra ring adds 200m to its range
+- item modules can be used for item transport (16 quartz + 16 stone + 1 chest)
+- fluid modules can be used for fluid transport (16 quartz + 16 stone + 1 bucket)
+- energy modules can be used for energy transport (16 quartz + 16 stone + 1 block of redstone)
+
 # Psi
 
 # Quark
@@ -252,6 +263,8 @@ These items are easily accessible once a blaze and ender pearl farm have been se
     - 1 ender pearl, 3 redstone, 16 clay, 4 iron, 2 gold nuggets, 2 blue dye
     - Quarry card: 3 iron, 6 redstone, 4 diamonds, 2 clay, 4 paper
     - Pump card: 13 iron, 6 redstone, 2 clay, 4 paper
+
+TODO explore the other machines
 
 # RFTools Control
 
