@@ -261,6 +261,14 @@ These items are easily accessible once a blaze and ender pearl farm have been se
 
 # Rope Bridge
 
+Allows the quick construction of a rope bridge over vast distances.
+
+- Requires the Bridge Building Gun (13 iron + flint & steel + 3 rope + 1 gunpowder)
+- Requires rope and slabs to build (rope is made with vines and string)
+- Stand in front (but not too much at the tip) of a ledge and hold right-click for a couple seconds, pointing at the target block
+- Bridge will be built!
+- A similar mechanic is available with the Ladder Gun, but that builds ladders instead. (ladders cannot float in the air)
+
 # Rustic
 
 # Secret Rooms
