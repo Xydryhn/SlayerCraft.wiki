@@ -295,6 +295,12 @@ These items are easily accessible once a blaze and ender pearl farm have been se
 
 # Waystones
 
+- Players can teleport from one waystone to another for free
+- Waystones cost 1 warpstone, 3 obsidian and some stone (warpstone = 1 emerald, 4 ender pearls and 4 purple dye)
+- Bound scrolls can also be used as one-use items (cost 1 ender pearl, 2 gold nuggets, 3 purple dye, 3 paper)
+- Warpstones can also be used to warp to a waystone. Warpstones have unlimited uses; but there is a cooldown.
+- Waystones in this modpack are configured to work only in the same dimension
+
 # Woot
 
 In order to create a mob factory:
