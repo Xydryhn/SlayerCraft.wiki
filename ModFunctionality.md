@@ -241,6 +241,8 @@ To create a portal: (note that at least 2 portals are needed)
 - a portal controller is needed (4 diamonds, 1 block of quartz, 16 quartz, 16 stone)
 - at least 3 rings are needed (26 blocks = 104 quartz + 104 stone) for a range of 600m
 - each extra ring adds 200m to its range
+- energy must be supplied to the portal controller; both for outgoing and incoming portals
+- right-click the portal to configure its settings and call a portal
 - item modules can be used for item transport (16 quartz + 16 stone + 1 chest)
 - fluid modules can be used for fluid transport (16 quartz + 16 stone + 1 bucket)
 - energy modules can be used for energy transport (16 quartz + 16 stone + 1 block of redstone)
